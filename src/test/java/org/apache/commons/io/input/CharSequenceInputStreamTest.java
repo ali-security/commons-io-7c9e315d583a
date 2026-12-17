@@ -248,7 +248,7 @@ public class CharSequenceInputStreamTest {
     }
 
     @Test
-    @Disabled // Test broken for charsets that create multiple bytes for a single char
+    @Disabled("Test broken for charsets that create multiple bytes for a single char") // Test broken for charsets that create multiple bytes for a single char
     public void testMarkReset_RequiredCharsets() throws Exception {
         for (final String csName : getRequiredCharsetNames()) {
             testMarkReset(csName);
@@ -336,7 +336,7 @@ public class CharSequenceInputStreamTest {
     }
 
     @Test
-    @Disabled // test is broken for charsets that generate multiple bytes per char.
+    @Disabled("test is broken for charsets that generate multiple bytes per char.") // test is broken for charsets that generate multiple bytes per char.
     public void testSkip_RequiredCharsets() throws Exception {
         for (final String csName : getRequiredCharsetNames()) {
             testSkip(csName);

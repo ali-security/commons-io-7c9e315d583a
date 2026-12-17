@@ -1218,7 +1218,7 @@ public class FileUtilsTestCase {
     }
 
     @Test
-    @Disabled
+    @Disabled("Disabled upstream: copies a multi-gigabyte file")
     public void testCopyFileLarge() throws Exception {
 
         final File largeFile = new File(temporaryFolder, "large.txt");
